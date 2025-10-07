@@ -55,15 +55,14 @@ const _: () = {
             match self.into_js() {
                 Ok(js) => js.into_abi(),
                 Err(err) => {
-                    let loc = core::panic::Location::caller();
+                    let loc = ::core::panic::Location::caller();
                     let msg = ::alloc::__export::must_use({
-                        let res = ::alloc::fmt::format(
+                        ::alloc::fmt::format(
                             format_args!(
                                 "(Converting type failed) {0} ({1}:{2}:{3})", err, loc
                                 .file(), loc.line(), loc.column(),
                             ),
-                        );
-                        res
+                        )
                     });
                     {
                         #[cold]
@@ -113,15 +112,14 @@ const _: () = {
             match value.into_js() {
                 Ok(js) => js.into(),
                 Err(err) => {
-                    let loc = core::panic::Location::caller();
+                    let loc = ::core::panic::Location::caller();
                     let msg = ::alloc::__export::must_use({
-                        let res = ::alloc::fmt::format(
+                        ::alloc::fmt::format(
                             format_args!(
                                 "(Converting type failed) {0} ({1}:{2}:{3})", err, loc
                                 .file(), loc.line(), loc.column(),
                             ),
-                        );
-                        res
+                        )
                     });
                     {
                         #[cold]
@@ -153,15 +151,14 @@ const _: () = {
                 .map(|value| match value.into_js() {
                     Ok(js) => js.into(),
                     Err(err) => {
-                        let loc = core::panic::Location::caller();
+                        let loc = ::core::panic::Location::caller();
                         let msg = ::alloc::__export::must_use({
-                            let res = ::alloc::fmt::format(
+                            ::alloc::fmt::format(
                                 format_args!(
                                     "(Converting type failed) {0} ({1}:{2}:{3})", err, loc
                                     .file(), loc.line(), loc.column(),
                                 ),
-                            );
-                            res
+                            )
                         });
                         {
                             #[cold]
@@ -305,15 +302,14 @@ const _: () = {
             match self.into_js() {
                 Ok(js) => js.into_abi(),
                 Err(err) => {
-                    let loc = core::panic::Location::caller();
+                    let loc = ::core::panic::Location::caller();
                     let msg = ::alloc::__export::must_use({
-                        let res = ::alloc::fmt::format(
+                        ::alloc::fmt::format(
                             format_args!(
                                 "(Converting type failed) {0} ({1}:{2}:{3})", err, loc
                                 .file(), loc.line(), loc.column(),
                             ),
-                        );
-                        res
+                        )
                     });
                     {
                         #[cold]
@@ -363,15 +359,14 @@ const _: () = {
             match value.into_js() {
                 Ok(js) => js.into(),
                 Err(err) => {
-                    let loc = core::panic::Location::caller();
+                    let loc = ::core::panic::Location::caller();
                     let msg = ::alloc::__export::must_use({
-                        let res = ::alloc::fmt::format(
+                        ::alloc::fmt::format(
                             format_args!(
                                 "(Converting type failed) {0} ({1}:{2}:{3})", err, loc
                                 .file(), loc.line(), loc.column(),
                             ),
-                        );
-                        res
+                        )
                     });
                     {
                         #[cold]
@@ -403,15 +398,14 @@ const _: () = {
                 .map(|value| match value.into_js() {
                     Ok(js) => js.into(),
                     Err(err) => {
-                        let loc = core::panic::Location::caller();
+                        let loc = ::core::panic::Location::caller();
                         let msg = ::alloc::__export::must_use({
-                            let res = ::alloc::fmt::format(
+                            ::alloc::fmt::format(
                                 format_args!(
                                     "(Converting type failed) {0} ({1}:{2}:{3})", err, loc
                                     .file(), loc.line(), loc.column(),
                                 ),
-                            );
-                            res
+                            )
                         });
                         {
                             #[cold]
