@@ -120,7 +120,7 @@ fn expand_into_wasm_abi(cont: &Container) -> TokenStream {
                 match self.into_js() {
                     Ok(js) => js.into_abi(),
                     Err(err) => {
-                        let loc = core::panic::Location::caller();
+                        let loc = ::core::panic::Location::caller();
                         let msg = format!("(Converting type failed) {} ({}:{}:{})", err, loc.file(), loc.line(), loc.column());
                         // In theory, `wasm_bindgen::throw_str(&msg)` should work, but the error emitted by `wasm_bindgen::throw_str` cannot be picked up by `#[should_panic(expect = ...)]` in tests, so we use a regular panic.
                         panic!("{}", msg);
@@ -159,7 +159,7 @@ fn expand_into_wasm_abi(cont: &Container) -> TokenStream {
                 match value.into_js() {
                     Ok(js) => js.into(),
                     Err(err) => {
-                        let loc = core::panic::Location::caller();
+                        let loc = ::core::panic::Location::caller();
                         let msg = format!("(Converting type failed) {} ({}:{}:{})", err, loc.file(), loc.line(), loc.column());
                         // In theory, `wasm_bindgen::throw_str(&msg)` should work, but the error emitted by `wasm_bindgen::throw_str` cannot be picked up by `#[should_panic(expect = ...)]` in tests, so we use a regular panic.
                         panic!("{}", msg);
@@ -184,7 +184,7 @@ fn expand_into_wasm_abi(cont: &Container) -> TokenStream {
                         match value.into_js() {
                         Ok(js) => js.into(),
                         Err(err) => {
-                            let loc = core::panic::Location::caller();
+                            let loc = ::core::panic::Location::caller();
                             let msg = format!("(Converting type failed) {} ({}:{}:{})", err, loc.file(), loc.line(), loc.column());
                             // In theory, `wasm_bindgen::throw_str(&msg)` should work, but the error emitted by `wasm_bindgen::throw_str` cannot be picked up by `#[should_panic(expect = ...)]` in tests, so we use a regular panic.
                             panic!("{}", msg);
